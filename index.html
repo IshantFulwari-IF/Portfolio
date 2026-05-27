@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevPortfolio - BCA Student Showcase</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="portfolio.css">
+
+    <style>
+      
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
+    <!-- Particles Background -->
+    <div id="particles" class="fixed inset-0 z-0"></div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 glass-effect">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="text-2xl font-bold">
+                    <span class="text-blue-400"></span>DevPortfolio<span class="text-blue-400"></span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link hover:text-blue-400 transition-colors">Home</a>
+                    <a href="#about" class="nav-link hover:text-blue-400 transition-colors">About</a>
+                    <a href="#projects" class="nav-link hover:text-blue-400 transition-colors">Projects</a>
+                    <a href="#skills" class="nav-link hover:text-blue-400 transition-colors">Skills</a>
+                    <a href="#contact" class="nav-link hover:text-blue-400 transition-colors">Contact</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu" class="text-white">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen gradient-bg flex items-center justify-center relative">
+        <div class="container mx-auto px-6 text-center z-10">
+            <div class="floating-animation">
+                <img src="ishant fulwari.jpeg" alt="Professional headshot of a young computer science student with confident smile and modern casual attire" class="w-48 h-48 rounded-full mx-auto mb-8 border-4 border-white shadow-2xl">
+            </div>
+            <h1 class="text-6xl md:text-8xl font-bold mb-4 fade-in">
+                Hi, I'm <span class="text-yellow-300">Ishant Fulwari</span>
+            </h1>
+            <p class="text-2xl md:text-3xl mb-8 fade-in typing-animation" id="typing-text">BCA Student & Web Developer</p>
+            <div class="fade-in">
+                <a href="#projects" class="bg-white text-gray-900 px-8 py-4 rounded-full font-bold hover:bg-gray-100 transition-colors mr-4">
+                    View My Work
+                </a>
+                <a href="#contact" class="border-2 border-white px-8 py-4 rounded-full font-bold hover:bg-white hover:text-gray-900 transition-colors">
+                    Get In Touch
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16 fade-in">About Me</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b3795f03-9715-471b-a69b-3a908daded6e.png" alt="Modern computer science workspace with multiple monitors showing code, programming books, and tech gadgets on a clean desk setup" class="rounded-lg shadow-2xl">
+                </div>
+                <div class="fade-in">
+                    <h3 class="text-3xl font-bold mb-6 text-blue-400">Passionate BCA Student</h3>
+                    <p class="text-lg mb-6 leading-relaxed">
+                        I'm a third-year Bachelor of Computer Applications (BCA) student with a passion for creating 
+                        innovative web solutions. My journey in programming started with curiosity and has evolved 
+                        into a deep love for crafting beautiful, functional websites and applications.
+                    </p>
+                    <p class="text-lg mb-6 leading-relaxed">
+                        I specialize in front-end development with HTML, CSS, and JavaScript, while also exploring 
+                        backend technologies. I believe in writing clean, maintainable code and creating user 
+                        experiences that make a difference.
+                    </p>
+                
+                   
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16 fade-in">Featured Projects</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="project-card bg-gray-800 rounded-lg overflow-hidden shadow-xl fade-in">
+                    <img src="otp generator.PNG" alt="OTP Generator Project Screenshot"
+                     class="w-full h-48 object-contain bg-gray-900 p-2 rounded">
+
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3 text-blue-400">OTP Generator</h3>
+                        <p class="text-gray-300 mb-4">
+                                        A secure OTP generator application that creates one-time passwords for authentication, 
+            ensuring safe login and verification processes with a simple and responsive interface.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-blue-600 text-xs px-2 py-1 rounded">HTML</span>
+                            <span class="bg-yellow-600 text-xs px-2 py-1 rounded">CSS</span>
+                            <span class="bg-purple-600 text-xs px-2 py-1 rounded">JavaScript</span>
+                            
+                        </div>
+                        <div class="flex justify-between">
+                            <a href="https://github.com/IshantFulwari-IF/OTP-Generator.git" class="text-gray-400 hover:text-gray-300">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card bg-gray-800 rounded-lg overflow-hidden shadow-xl fade-in">
+                    <img src="java program.PNG" alt="Task management application dashboard with project boards, task lists, and team collaboration features in modern dark theme" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3 text-green-400">Java(Array,String,Patterns)</h3>
+                        <p class="text-gray-300 mb-4">
+                           	Console-based Java application featuring pattern generation, string manipulation, and number logic using core Java concepts.                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-blue-600 text-xs px-2 py-1 rounded">Java</span>
+                           
+                        </div>
+                        <div class="flex justify-between">
+                            <a href="#" class="text-gray-400 hover:text-gray-300">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 
+                <div class="project-card bg-gray-800 rounded-lg overflow-hidden shadow-xl fade-in">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e3602813-1797-47d4-b930-db9cf011adf5.png" alt="Weather application interface displaying current weather conditions, 7-day forecast, and location-based weather maps with modern UI design" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3 text-purple-400">Weather Dashboard</h3>
+                        <p class="text-gray-300 mb-4">
+                            An interactive weather application with location-based forecasts, beautiful animations, 
+                            and detailed weather analytics using external APIs.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-yellow-600 text-xs px-2 py-1 rounded">JavaScript</span>
+                            <span class="bg-blue-600 text-xs px-2 py-1 rounded">CSS3</span>
+                            <span class="bg-green-600 text-xs px-2 py-1 rounded">API Integration</span>
+                            <span class="bg-purple-600 text-xs px-2 py-1 rounded">Chart.js</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <a href="#" class="text-blue-400 hover:text-blue-300">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-gray-300">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>-->
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16 fade-in">Technical Skills</h2>
+            
+            <!-- Programming Languages -->
+            <div class="mb-12 fade-in">
+                <h3 class="text-2xl font-bold mb-8 text-center text-blue-400">Programming Languages</h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span>JavaScript</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-3">
+                                <div class="skill-bar bg-yellow-500 h-3 rounded-full" style="--skill-width: 90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span>HTML/CSS</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-3">
+                                <div class="skill-bar bg-blue-500 h-3 rounded-full" style="--skill-width: 95%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span>PHP</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-3">
+                                <div class="skill-bar bg-purple-500 h-3 rounded-full" style="--skill-width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span>Python</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-3">
+                                <div class="skill-bar bg-green-500 h-3 rounded-full" style="--skill-width: 75%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span>Java</span>
+                                <span>70%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-3">
+                                <div class="skill-bar bg-red-500 h-3 rounded-full" style="--skill-width: 70%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span>SQL</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-3">
+                                <div class="skill-bar bg-indigo-500 h-3 rounded-full" style="--skill-width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Technologies & Frameworks -->
+            <div class="fade-in">
+                <h3 class="text-2xl font-bold mb-8 text-center text-green-400">Technologies & Frameworks</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6">
+                    <div class="tech-icon text-center">
+                        <i class="fab fa-react text-6xl text-blue-400 mb-2"></i>
+                        <p class="text-sm">React</p>
+                    </div>
+                    <div class="tech-icon text-center">
+                        <i class="fab fa-node-js text-6xl text-green-400 mb-2"></i>
+                        <p class="text-sm">Node.js</p>
+                    </div>
+                    <div class="tech-icon text-center">
+                        <i class="fab fa-bootstrap text-6xl text-purple-400 mb-2"></i>
+                        <p class="text-sm">Bootstrap</p>
+                    </div>
+                    <div class="tech-icon text-center">
+                        <i class="fab fa-git-alt text-6xl text-orange-400 mb-2"></i>
+                        <p class="text-sm">Git</p>
+                    </div>
+                    <div class="tech-icon text-center">
+                        <i class="fas fa-database text-6xl text-blue-300 mb-2"></i>
+                        <p class="text-sm">MySQL</p>
+                    </div>
+                    <div class="tech-icon text-center">
+                        <i class="fab fa-figma text-6xl text-pink-400 mb-2"></i>
+                        <p class="text-sm">Figma</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 gradient-bg">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16 fade-in">Get In Touch</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="fade-in">
+                    <h3 class="text-2xl font-bold mb-6">Let's Work Together</h3>
+                    <p class="text-lg mb-8 opacity-90">
+                        I'm always open to discussing new opportunities, collaborating on interesting projects, 
+                        or just having a chat about technology and web development.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-2xl mr-4 text-yellow-300"></i>
+                            <span>ishantfulwari08@email.com</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-2xl mr-4 text-yellow-300"></i>
+                            <span>+91 8302343743</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-2xl mr-4 text-yellow-300"></i>
+                            <span>Ajmer, Rajasthan, India</span>
+                        </div>
+                    </div>
+                    <div class="flex space-x-4 mt-8">
+                        <a href="https://github.com/IshantFulwari-IF" class="text-3xl hover:text-yellow-300 transition-colors">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="http://www.linkedin.com/in/ishant-fulwari-" class="text-3xl hover:text-yellow-300 transition-colors">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        
+                        <a href="https://www.instagram.com/ishant_fulwari_/" class="text-3xl hover:text-yellow-300 transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="fade-in">
+                    <form class="contact-form p-8 rounded-lg">
+                        <div class="mb-6">
+                            <label class="block text-sm font-bold mb-2" for="name">Name</label>
+                            <input class="w-full px-4 py-3 bg-white bg-opacity-10 border border-white border-opacity-30 rounded-lg focus:outline-none focus:border-yellow-300 transition-colors" id="name" type="text" placeholder="Your Name">
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-sm font-bold mb-2" for="email">Email</label>
+                            <input class="w-full px-4 py-3 bg-white bg-opacity-10 border border-white border-opacity-30 rounded-lg focus:outline-none focus:border-yellow-300 transition-colors" id="email" type="email" placeholder="your.email@example.com">
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-sm font-bold mb-2" for="message">Message</label>
+                            <textarea class="w-full px-4 py-3 bg-white bg-opacity-10 border border-white border-opacity-30 rounded-lg focus:outline-none focus:border-yellow-300 transition-colors h-32 resize-none" id="message" placeholder="Your message here..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-yellow-300 text-gray-900 font-bold py-3 px-6 rounded-lg hover:bg-yellow-200 transition-colors">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-gray-400">
+                © 2025 Ishant Fulwari Developer. Built with <span class="text-red-400">❤</span> using HTML, CSS & JavaScript.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Skill bar animations
+        const skillObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const skillBars = entry.target.querySelectorAll('.skill-bar');
+                    skillBars.forEach(bar => {
+                        setTimeout(() => {
+                            bar.classList.add('animate');
+                        }, 200);
+                    });
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('#skills > div').forEach(el => {
+            skillObserver.observe(el);
+        });
+
+        // Typing animation
+        const typingText = document.getElementById('typing-text');
+        const texts = ['BCA Student & Web Developer', 'Frontend Enthusiast', 'Problem Solver', 'Tech Explorer'];
+        let textIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+
+        function typeWriter() {
+            const currentText = texts[textIndex];
+            
+            if (isDeleting) {
+                typingText.textContent = currentText.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                typingText.textContent = currentText.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            if (!isDeleting && charIndex === currentText.length) {
+                setTimeout(() => isDeleting = true, 2000);
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                textIndex = (textIndex + 1) % texts.length;
+            }
+
+            setTimeout(typeWriter, isDeleting ? 50 : 100);
+        }
+
+        setTimeout(typeWriter, 1000);
+
+        // Particle system
+        function createParticle() {
+            const particle = document.createElement('div');
+            particle.className = 'particle';
+            particle.style.left = Math.random() * 100 + 'vw';
+            particle.style.width = Math.random() * 10 + 5 + 'px';
+            particle.style.height = particle.style.width;
+            particle.style.animationDuration = Math.random() * 3 + 2 + 's';
+            
+            document.getElementById('particles').appendChild(particle);
+            
+            setTimeout(() => {
+                particle.remove();
+            }, 5000);
+        }
+
+        setInterval(createParticle, 300);
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Mobile menu toggle
+        const mobileMenu = document.getElementById('mobile-menu');
+        const nav = document.querySelector('nav div div div:last-child');
+        
+        mobileMenu.addEventListener('click', () => {
+            nav.classList.toggle('hidden');
+        });
+
+        // Form submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! I\'ll get back to you soon.');
+            this.reset();
+        });
+
+        // Project card interactions
+        document.querySelectorAll('.project-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-10px) scale(1.02)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+
+        // Active navigation highlighting
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('nav a[href^="#"]');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('text-yellow-300');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('text-yellow-300');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
